@@ -19,8 +19,8 @@ const HomePage = () => {
       
       
 
-       <div className="bg-gradient-to-b from-orange-400 to-orange-600 py-6 md:py-6 px-6 sm:px-12 text-center 
-       mx-auto shadow-xl text-white font-bold ">
+       <div className=" md:h-40 bg-gradient-to-b from-orange-400 to-orange-600 py-6 md:py-12 px-6 md:px-10 sm:px-12 text-center 
+          mx-auto shadow-xl text-white font-bold md:font-medium md:text-2xl ">
            <p> Connecting With Qualified Employees And Job Search Made Easy  </p>
        </div>
     
