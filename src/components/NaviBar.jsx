@@ -20,7 +20,8 @@ const NaviBar = () => {
           {/* Logo Section */}
           <div className="flex items-center space-x-2">
             <Link to="/">
-              <img className="pointer-events-none select-none w-10 md:w-18 h-10 md:h-18 object-contain" src={FJ} alt="Find Job Logo" />
+              <img className="pointer-events-none select-none w-8 sm:w-12 md:w-16 lg:w-8 h-8 sm:w-12 md:h-10 lg:h-10
+               object-contain" src={FJ} alt="Find Job Logo" />
             </Link>
 
             <Link to="/" className=" font-extrabold italic lg:text-xl md:text-3xl text-indigo-900 tracking-tight">
