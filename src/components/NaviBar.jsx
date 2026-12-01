@@ -15,7 +15,7 @@ const NaviBar = () => {
   return (
     <nav className="fixed top-0 left-0 w-full border-b border-white shadow-xl bg-white z-50 mb-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between lg:h-18 md:h-20 sm:h-18 items-center">
+        <div className="flex justify-between lg:h-18 md:h-20 h-16 items-center">
           
           {/* Logo Section */}
           <div className="flex items-center space-x-2">
