@@ -31,7 +31,7 @@ const HomePage = () => {
     <FindJob />
            
     <div className="bg-gradient-to-b from-orange-400 to-orange-600 text-black py-6 md:py-6 px-6 sm:px-12
-        text-center mx-auto shadow-2xl text-white font-bold md:text-2xl lg:text-base mt-8 md:mt-75 lg:mt-6">
+        text-center mx-auto shadow-2xl text-white font-bold md:text-2xl lg:text-base mt-8 md:mt-90 lg:mt-6">
           <p>Find A Job That Suits Your Interest And Skills</p>
     </div>
         {/* Embedded Jobs Feed */}

@@ -4,9 +4,9 @@ import { Link } from 'react-router-dom'
 const FindJob = () => {
   return (
     <>
-       <div className='grid grid-cols-1 md:grid-cols-1 lg:grid-cols-2 sm:mt-20 mt-10 px-4 bg-stone-200 sm:h-130 h-180'>
+       <div className='grid grid-cols-1 md:grid-cols-1 lg:grid-cols-2 sm:mt-20 mt-10 px-1 pt-3 bg-stone-200 sm:h-120 h-180'>
             <div className='bg-orange-400 sm:h-105 h-105 lg:h-[28rem]'>
-               <div className='sm:my-2 my-2 mx-3 sm:pl-8 pl-1 h-100 lg:h-108 bg-stone-100 shadow-2xl rounded-lg'>
+               <div className='sm:my-2 my-2 mx-2 sm:pl-8 pl-1 h-100 lg:h-108 bg-stone-100 shadow-2xl rounded-lg'>
                  <h2 className='text-2xl md:text-4xl lg:text-4xl font-bold text-orange-400 pt-15 md:pt-12 lg:pt-30 pb-4 px-4 mb-4 max-w-7xl mx-auto'>
                  Find Your Job Opportunity Here
                  </h2>
