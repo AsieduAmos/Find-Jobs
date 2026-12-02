@@ -23,7 +23,7 @@ const JobPage = ({ isHome = false }) => {
         }))
 
         // If this is the home page, only show 3 jobs
-        setJobDetails(isHome ? filteredData.slice(0, 3) : filteredData)
+        setJobDetails(isHome ? filteredData.slice(0, 12) : filteredData)
       } catch (error) {
         console.error('Error fetching job details:', error)
       } finally {
