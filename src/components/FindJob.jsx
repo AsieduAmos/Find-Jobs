@@ -25,9 +25,9 @@ const FindJob = () => {
               </div>
               <div className="w-full aspect-[4/3] sm:aspect-video md:h-96 lg:h-[28rem] bg-[url('/src/images/employee.jpg')]
                    bg-cover bg-center bg-no-repeat relative flex flex-col justify-end md:block image-render-auto">
-               <div className="text-center bg-white text-orange-400 sm:w-2/5 w-full mt-0 md:mt-16 lg:mt-24 h-18 md:h-26 lg:h-14
-                sm:ml-28 ml-1 shadow-2xl mb-24 rounded-lg"> 
-                   <p className="text-base sm:text-lg md:text-2xl lg:text-sm font-semibold leading-relaxed sm:py-4 py-2 ">
+               <div className="text-center bg-white text-orange-400 lg:w-2/5 md:w-3/5 w-4/5 mt-0 md:mt-16 lg:mt-24 h-12 md:h-22 lg:h-12
+                sm:ml-28 ml-1 shadow-2xl mb-28 rounded-lg"> 
+                   <p className="text-base sm:text-lg md:text-2xl lg:text-sm font-semibold leading-relaxed sm:py-2 py-2 ">
                          Skip The Stress And Find Job 
                       </p>
                 </div>
