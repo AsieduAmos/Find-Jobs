@@ -67,12 +67,15 @@ const continueWithGoogle = async (e) => {
 <>
    <AuthNaviBar />
  
-    <div className='mx-auto bg-slate-500 rounded-lg shadow-2xl relative mx-6 w-full sm:w-2/5 mt-10 mb-30'>
+    <div className='mx-auto bg-slate-500 rounded-lg shadow-2xl relative mx-6 sm:w-full
+             md:w-4/5 lg:w-2/5 sm:mt-10 md:mt-30 lg:mt-10 lg:mb-30 md:mb-20 sm:mb-10'>
          <form onSubmit={handleLogin}
-         className='space-y-6 px-5 py-12 bg-stone-100 w-full text-stone-700'>
-            <p className='text-4xl font-bold text-stone-600 '>Sign In</p>
+            className='space-y-6 px-5 py-12 bg-stone-100 w-full text-stone-700'>
+            <p className='text-4xl md:text-6xl lg:text-4xl font-bold text-stone-600 mt-6 '>
+              Sign In
+            </p>
 
-             <div className='text-stone-500 '>If you have not created an account yet, then please{' '}
+             <div className='text-stone-500 text-base md:text-3xl lg:text-base '>If you have not created an account yet, then please{' '}
              <Link to='/SignUp' className='hover:underline text-red-600 '
             > sing up</Link>{' '} first
              </div>
@@ -84,9 +87,9 @@ const continueWithGoogle = async (e) => {
              )}
             
         <div>
-           <label className='block mb-2 text-lg font-medium' htmlFor='email'>
+           <label className='block mb-2 lg:text-lg sm:text-lg md:text-3xl font-medium' htmlFor='email'>
             Login:</label>
-           <input className='w-full p-3 bg-white rounded-md shadow-2xl'
+           <input className='w-full lg:p-3 md:p-6 p-3 lg:text-sm sm:text-sm md:text-3xl bg-white rounded-md shadow-2xl'
                  type='email'
                  name='email'
                  id='email' 
@@ -98,9 +101,9 @@ const continueWithGoogle = async (e) => {
         </div>
 
         <div>
-          <label className='block mb-2 text-lg font-medium ' htmlFor='password'>
+          <label className='block mb-2 lg:text-lg sm:text-lg md:text-3xl font-medium ' htmlFor='password'>
             Password:</label>
-          <input className='w-full p-3 bg-white rounded-md shadow-2xl  '
+          <input className='w-full lg:p-3 md:p-6 p-3 lg:text-sm sm:text-sm md:text-3xl bg-white rounded-md shadow-2xl  '
                 type='password'
                 name='Password'
                 id='Password' 
@@ -115,14 +118,14 @@ const continueWithGoogle = async (e) => {
            <button
                type='submit'
                disabled={loading}
-               className=' text-white bg-blue-400 hover:shadow-xl cursor-pointer
-               border-white px-8 py-3 mt-4 mb-2' >
+               className=' text-white bg-blue-400 hover:shadow-xl cursor-pointer text-sm lg:text-sm md:text-2xl
+               border-white px-8 lg:px-8 md:px-8 py-3 lg:py-3 md:py-6 mt-4 mb-2' >
                {loading ? 'Signing in...' : 'SIGN IN'}
                
            </button>
 
-         <div className='text-white bg-green-600 hover:shadow-xl cursor-pointer
-               border-white px-8 py-3 mt-4 mb-2 '>
+         <div className='text-white bg-green-600 hover:shadow-xl cursor-pointer text-sm lg:text-sm md:text-2xl
+               border-white px-8 lg:px-8 md:px-8 py-3 lg:py-3 md:py-6 mt-4 mb-2 '>
              <Link to='/resetpassword'
             > FORGOT PASSWORD?
             </Link> 
@@ -130,10 +133,10 @@ const continueWithGoogle = async (e) => {
 
            </div>
             <div>
-                <h2 className='lg:ml-60 ml-40'>OR</h2>
+                <h2 className='lg:ml-60 ml-40 md:ml-60 text-lg lg:text-lg md:text-3xl'>OR</h2>
             <button 
-            className=' text-stone-600 hover:text-red-500 bg-white hover:bg-stone-200 cursor-pointer lg:ml-30
-              ml-8 border-white px-14 py-3 mt-6 mb-2 border rounded-md '
+            className='text-stone-600 hover:text-red-500 text-lg lg:text-lg md:text-3xl bg-white 
+            hover:bg-stone-200 cursor-pointer lg:ml-30 ml-6 md:ml-20 border-white px-14 py-3 mt-6 mb-2 border rounded-md '
                onClick={continueWithGoogle}>
               Continue with Google
            
