@@ -119,9 +119,10 @@ const AddJob = () => {
       {showAuthPopup && (
         <div className="fixed inset-0 z-0 flex items-center justify-center bg-white/30 backdrop-blur-sm lg:px-4 md:px-2 sm:px-4">
           <div className="bg-white rounded-xl shadow-2xl lg:max-w-sm md:max-w-2xl sm:max-w-sm w-full p-6 text-center border border-gray-100">
-            <div className="mx-auto flex items-center justify-center lg:h-12 md:h-22 sm:h-12 lg:w-12 md:w-22 sm:w-12 rounded-full bg-orange-100 mb-4">
-              <span className="text-orange-600 lg:text-xl sm:text-xl md:text-5xl font-bold">!</span>
+            <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-orange-100 md:h-16 md:w-16">
+              <span className="text-xl font-bold text-orange-600 md:text-2xl">!</span>
             </div>
+
             <h3 className="lg:text-lg sm:text-lg md:text-2xl font-bold text-gray-900 mb-2">
               Not Logged In
             </h3>
