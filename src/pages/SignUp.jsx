@@ -54,37 +54,45 @@ const SignUp = () => {
   return (
    
 <>
-      <AuthNaviBar />
+    <AuthNaviBar />
  
-    <div className='mx-auto bg-slate-500 rounded-lg shadow-2xl relative mx-6 w-full sm:w-2/5 mt-10 mb-30'>
-         <form onSubmit={handleSignUp}
+    <div className='mx-auto bg-slate-500 rounded-lg shadow-2xl relative mx-6 sm:w-full md:w-4/5 lg:w-2/5
+         sm:mt-10 md:mt-30 lg:mt-10 lg:mb-30 md:mb-20 sm:mb-10'>
+      <form onSubmit={handleSignUp}
           className='space-y-6 px-5 py-12 bg-stone-100 w-full text-stone-700'>
            
-            <div className='text-center mb-10'>
-                 <p className='text-3xl font-bold text-stone-600 mb-2 '>Sign Up</p>
-                 <p className='text-stone-500'>fields marked (*) are mandatory</p>
-            
-            </div>
+        <div className='text-center mb-10'>
+           <p className='text-4xl md:text-6xl lg:text-4xl font-bold text-stone-600 mt-6'>
+              Sign Up
+           </p>
+           <p className='text-stone-500 text-base md:text-3xl lg:text-base '>
+              Fields marked (*) are mandatory
+           </p>
+        </div>
 
             
 
-         <div className='grid grid-cols-1 sm:grid-cols-2 gap-4'>
-           <div>
-           <label className='block mb-2 text-lg font-medium text-stone-400'>Username*</label>
+        <div className='grid lg:grid-cols-2 sm:grid-cols-2 md:grid-cols-1 gap-4'>
+          <div>
+            <label className='block mb-2 lg:text-lg sm:text-lg md:text-3xl font-medium'>
+            Username*
+           </label>
            <input onChange={(e) => setUsername(e.target.value)}
-                className='w-full p-3 bg-white rounded-md shadow-2xl'
+                className='w-full lg:p-3 md:p-6 p-3 lg:text-sm sm:text-sm md:text-3xl bg-white rounded-md shadow-2xl'
                  type='text'
                  name='username'
                  id='username' 
                  required
                  placeholder='Username'
            />
-           </div>
+          </div>
             
-           <div>
-           <label className='block mb-2 text-lg font-medium text-stone-400'>Email</label>
+          <div>
+           <label className='block mb-2 lg:text-lg sm:text-lg md:text-3xl font-medium'>
+            Email
+           </label>
            <input onChange={(e) => setEmail(e.target.value)}
-                className='w-full p-3 bg-white rounded-md shadow-2xl'
+                className='w-full lg:p-3 md:p-6 p-3 lg:text-sm sm:text-sm md:text-3xl bg-white rounded-md shadow-2xl'
                  type='email'
                  name='email'
                  id='email' 
@@ -94,11 +102,13 @@ const SignUp = () => {
           </div>
         </div>
 
-      <div className='grid grid-cols-1 sm:grid-cols-2 gap-4'>
-        <div>
-          <label className='block mb-2 text-lg font-medium text-stone-400'>Password*</label>
+       <div className='grid lg:grid-cols-2 sm:grid-cols-2 md:grid-cols-1 gap-4'>
+         <div>
+          <label className='block mb-2 lg:text-lg sm:text-lg md:text-3xl font-medium'>
+            Password*
+          </label>
           <input onChange={(e) => setPassword(e.target.value)}
-                className='w-full p-3 bg-white rounded-md shadow-2xl  '
+                className='w-full lg:p-3 md:p-6 p-3 lg:text-sm sm:text-sm md:text-3xl bg-white rounded-md shadow-2xl  '
                 type='password'
                 name='Password'
                 id='Password' 
@@ -108,9 +118,11 @@ const SignUp = () => {
          </div>
 
          <div>
-          <label className='block mb-2 text-lg font-medium text-stone-400'>Re-enter Password*</label>
+          <label className='block mb-2 lg:text-lg sm:text-lg md:text-3xl font-medium'>
+            Re-enter Password*
+          </label>
           <input onChange={(e) => setConfirmPassword(e.target.value)}
-                className='w-full p-3 bg-white rounded-md shadow-2xl  '
+                className='w-full lg:p-3 md:p-6 p-3 lg:text-sm sm:text-sm md:text-3xl bg-white rounded-md shadow-2xl  '
                 type='password'
                 name='ConfirmPassword'
                 id='ConfirmPassword' 
@@ -120,34 +132,27 @@ const SignUp = () => {
          </div>
        </div>  
 
-          
-            <div className=' items-center'>
+       <div className=' items-center'>
            <button
-               type='submit' className=' text-white bg-blue-400 hover:shadow-xl cursor-pointer
-               border-white px-14 py-3 mt-4 lg:ml-40 ml-20' 
+               type='submit' className='text-white bg-blue-400 hover:shadow-xl cursor-pointer text-sm lg:text-sm md:text-2xl
+               border-white px-8 lg:px-8 md:px-14 py-3 lg:py-3 md:py-6 mt-4 lg:ml-50 ml-30 md:ml-50' 
                onClick={handleSignUp}>
                CREATE
            </button>
 
-          </div>
-           <h2 className='lg:ml-60 ml-40'>OR</h2>
-           <div>
+       </div>
+           <h2 className='lg:ml-60 ml-40 md:ml-70 text-lg lg:text-lg md:text-3xl'>OR</h2>
+        <div>
             <button 
-            className=' text-stone-600  hover:text-red-500 bg-white hover:bg-stone-200 cursor-pointer
-               border-white px-14 py-3 mb-2 rounded-md lg:ml-30 ml-8 border border-white'
+            className=' text-stone-600 hover:text-red-500 text-lg lg:text-lg md:text-3xl bg-white hover:bg-stone-200 cursor-pointer 
+                 lg:ml-30 ml-5 md:ml-20 border-white px-14 py-3 mt-6 lg:py-3 md:py-6 mb-2 border rounded-md'
                onClick={continueWithGoogle}>
               Continue with Google
            
             </button>
-           </div>
-
-         
-        
-        </form> 
-        
-      </div>
-  
-
+        </div>
+   </form> 
+ </div>
 </>
   )
 }
