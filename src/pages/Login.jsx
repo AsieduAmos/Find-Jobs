@@ -71,14 +71,18 @@ const continueWithGoogle = async (e) => {
              md:w-4/5 lg:w-2/5 sm:mt-10 md:mt-30 lg:mt-10 lg:mb-30 md:mb-20 sm:mb-10'>
          <form onSubmit={handleLogin}
             className='space-y-6 px-5 py-12 bg-stone-100 w-full text-stone-700'>
+           <div className='text-center mb-10'> 
             <p className='text-4xl md:text-6xl lg:text-4xl font-bold text-stone-600 mt-6 '>
               Sign In
             </p>
+            
 
-             <div className='text-stone-500 text-base md:text-3xl lg:text-base '>If you have not created an account yet, then please{' '}
+             <div className='text-stone-500 text-base md:text-3xl lg:text-base mt-2 '>If you have not created an account yet, then please{' '}
              <Link to='/SignUp' className='hover:underline text-red-600 '
             > sing up</Link>{' '} first
              </div>
+            </div> 
+            
 
              {error && (
                <div className=' p-3 text-sm text-red-600 text-center font-medium mt-4'>
