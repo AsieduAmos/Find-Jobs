@@ -136,7 +136,7 @@ const continueWithGoogle = async (e) => {
                 <h2 className='lg:ml-60 ml-40 md:ml-60 text-lg lg:text-lg md:text-3xl'>OR</h2>
             <button 
             className='text-stone-600 hover:text-red-500 text-lg lg:text-lg md:text-3xl bg-white 
-            hover:bg-stone-200 cursor-pointer lg:ml-30 ml-6 md:ml-20 border-white px-14 py-3 mt-6 mb-2 border rounded-md '
+            hover:bg-stone-200 cursor-pointer lg:ml-30 ml-5 md:ml-20 border-white px-14 py-3 lg:py-3 md:py-6 mt-6 mb-2 border rounded-md '
                onClick={continueWithGoogle}>
               Continue with Google
            
