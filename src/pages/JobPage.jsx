@@ -36,11 +36,12 @@ const JobPage = ({ isHome = false }) => {
 
   return (
 <>
-    <NaviBar />
+  <NaviBar />
     <section className="bg-slate-100 py-12">
       {/* Dynamic Heading Section */}
       <div className="bg-stone-100 shadow-sm mb-4">
-        <h2 className="font-bold text-2xl md:text-4xl text-center text-orange-600 py-8 px-4 max-w-7xl mx-auto">
+        <h2 className="font-bold text-3xl md:text-5xl lg:text-3xl text-center text-orange-600 py-8 px-4 max-w-7xl 
+           mx-auto">
           {isHome ? 'Recent Job Posts' : 'Browse Jobs'}
         </h2>
       </div>
@@ -60,21 +61,23 @@ const JobPage = ({ isHome = false }) => {
             {jobDetails.map((jobDetail) => (
               <div
                 key={jobDetail.id}
-                className="flex flex-col justify-between p-6 rounded-xl shadow-md bg-white border border-gray-100 hover:shadow-lg transition duration-200"
+                className="flex flex-col justify-between p-6 rounded-xl shadow-md bg-white border border-gray-100 hover:shadow-lg 
+                  transition duration-200"
               >
                 {/* Main Card Content */}
                 <div>
                   <div className="flex justify-between items-start gap-2 mb-3">
-                    <h3 className="text-xl text-black font-bold leading-snug">
+                    <h3 className="text-xl md:text-2xl lg:text-xl text-stone-800 font-bold leading-snug">
                       {jobDetail.title || 'Untitled Job'}
                     </h3>
 
-                    <span className="inline-block bg-gray-100 text-gray-600 text-xs px-2.5 py-1 rounded-full font-medium whitespace-nowrap">
+                    <span className="inline-block bg-gray-100 text-gray-600 text-xs md:text-lg lg:text-xs px-2.5 md:px-3 lg:px-2.5
+                     py-1 md:py-2 lg:py-1 rounded-full font-medium whitespace-nowrap">
                       {jobDetail.type || 'Full Time'}
                     </span>
                   </div>
 
-                  <p className="mb-4 text-black text-sm md:text-base leading-relaxed">
+                  <p className="mb-4 text-base md:text-xl lg:text-base text-stone-700 font-normal leading-relaxed">
                     {jobDetail.description
                       ? `${jobDetail.description.slice(0, 90)}...`
                       : 'No description available'}
@@ -83,7 +86,7 @@ const JobPage = ({ isHome = false }) => {
 
                 {/* Card Footer Details */}
                 <div className="mt-4 border-t border-gray-100 pt-4">
-                  <div className="flex justify-between items-center text-sm mb-4">
+                  <div className="flex justify-between items-center text-xs md:text-lg lg:text-xs mb-4">
                     <span className="font-semibold text-indigo-700">
                       {jobDetail.salary || 'Salary not specified'}
                     </span>
@@ -102,7 +105,8 @@ const JobPage = ({ isHome = false }) => {
 
                   <Link
                     to={`/jobpage/${jobDetail.id}`}
-                    className="block w-full text-center text-black py-2 px-4 rounded-lg bg-orange-400 hover:bg-orange-600 transition text-sm font-bold shadow-sm"
+                    className="block w-full text-center text-black py-2 px-4 rounded-lg bg-orange-400 hover:bg-orange-600 
+                    transition text-sm md:text-lg lg:text-sm font-bold shadow-sm"
                   >
                     Read More
                   </Link>

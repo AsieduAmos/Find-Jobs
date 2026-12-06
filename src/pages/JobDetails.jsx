@@ -86,9 +86,9 @@ const JobDetails = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <Link
             to="/jobpage"
-            className="inline-flex items-center text-base font-bold hover:text-orange-700 transition-colors"
+            className="inline-flex items-center text-sm md:text-xl lg:text-sm font-bold hover:text-orange-700 transition-colors"
           >
-            <FaArrowLeft className="mr-2 text-sm" />
+            <FaArrowLeft className="mr-2 " />
             Back to Browse Jobs
           </Link>
         </div>
@@ -105,18 +105,19 @@ const JobDetails = () => {
             {/* Header Card */}
             <div className="bg-white p-6 rounded-lg shadow-md text-center md:text-left">
 
-              <span className="inline-block bg-indigo-50 text-indigo-700 text-sm font-semibold px-3 py-1 rounded-full mb-3">
+              <span className="inline-block bg-indigo-50 text-indigo-700 text-sm md:text-lg lg:text-sm font-semibold px-3 py-1 
+                  rounded-full mb-3">
                 {jobDetails?.type || 'Job'}
               </span>
 
-              <h1 className="text-2xl md:text-3xl text-black font-bold mb-4">
+              <h1 className="text-xl md:text-3xl lg:text-xl text-black font-bold mb-4">
                 {jobDetails?.title || 'Job Title'}
               </h1>
 
               <div className="flex items-center justify-center md:justify-start text-gray-600 font-medium">
-                <FaMapMarker className="text-red-600 mr-2 text-sm flex-shrink-0" />
+                <FaMapMarker className="text-red-600 mr-2 text-sm md:text-xl lg:text-sm flex-shrink-0" />
 
-                <p className="text-red-600">
+                <p className="text-red-600 text-sm md:text-xl lg:text-sm ">
                   {jobDetails?.location || 'Location not specified'}
                 </p>
               </div>
@@ -125,19 +126,19 @@ const JobDetails = () => {
             {/* Description & Salary Card */}
             <div className="bg-white p-6 rounded-lg shadow-md">
 
-              <h3 className="text-xl text-black font-bold mb-4">
+              <h3 className="text-xl md:text-3xl lg:text-xl text-black font-bold mb-4">
                 Job Description
               </h3>
 
-              <p className="text-gray-600 leading-relaxed mb-6 whitespace-pre-line">
+              <p className="text-gray-600 leading-relaxed mb-6 whitespace-pre-line text-base md:text-xl lg:text-base ">
                 {jobDetails?.description || 'No description available.'}
               </p>
 
-              <h3 className="text-xl text-black font-bold mb-2">
+              <h3 className="text-xl md:text-3xl lg:text-xl text-black font-bold mb-2">
                 Salary Range
               </h3>
 
-              <p className="text-orange-500 font-semibold text-sm">
+              <p className="text-orange-500 font-semibold text-sm md:text-xl lg:text-sm ">
                 {jobDetails?.salary || 'Salary not specified'}
               </p>
 
@@ -150,11 +151,13 @@ const JobDetails = () => {
             {/* Company Info Card */}
             <div className="bg-white p-6 rounded-lg shadow-md">
 
-              <h3 className="text-xl text-orange-600 font-bold mb-4 border-b pb-2">
+              <h3 className="text-xl md:text-3xl lg:text-xl text-orange-600 font-bold mb-4 border-b pb-2">
                 Company Information
               </h3>
-              <h2 className='text-xs font-bold text-gray-400 mb-2'>COMPANY NAME</h2>
-              <h4 className="text-lg text-black font-medium mb-2">
+              <h2 className='text-xl md:text-3xl lg:text-xl  font-bold text-gray-400 mb-2'>
+                COMPANY NAME
+              </h2>
+              <h4 className="text-lg md:text-2xl lg:text-lg  text-black font-medium mb-2">
                 {jobDetails?.company?.name || 'Company name not available'}
               </h4>
 
@@ -162,11 +165,12 @@ const JobDetails = () => {
 
                 {/* Email */}
                 <div>
-                  <h5 className="text-xs font-bold uppercase tracking-wider text-gray-400">
+                  <h5 className="text-xl md:text-3xl lg:text-xl font-bold uppercase tracking-wider text-gray-400">
                     Contact Email
                   </h5>
 
-                  <p className="mt-1 bg-slate-50 border border-slate-200 text-gray-700 break-all font-semibold rounded p-2 text-sm">
+                  <p className="mt-1 bg-slate-50 border border-slate-200 text-gray-700 break-all font-semibold rounded p-2 
+                     text-lg md:text-2xl lg:text-lg ">
                     {jobDetails?.company?.email || 'Email not available'}
                   </p>
                 </div>
@@ -177,7 +181,7 @@ const JobDetails = () => {
             {/* Admin Management Card */}
             <div className="bg-white p-6 rounded-lg shadow-md">
 
-              <h3 className="text-xl text-orange-600 font-bold mb-4 text-center">
+              <h3 className="text-xl md:text-3xl lg:text-xl text-orange-600 font-bold mb-4 text-center">
                 Manage Job
               </h3>
 
