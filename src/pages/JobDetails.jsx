@@ -154,7 +154,7 @@ const JobDetails = () => {
               <h3 className="text-xl md:text-3xl lg:text-xl text-orange-600 font-bold mb-4 border-b pb-2">
                 Company Information
               </h3>
-              <h2 className='text-xl md:text-3xl lg:text-xl  font-bold text-gray-400 mb-2'>
+              <h2 className='text-lg md:text-2xl lg:text-lg font-bold text-gray-400 mb-2'>
                 COMPANY NAME
               </h2>
               <h4 className="text-lg md:text-2xl lg:text-lg  text-black font-medium mb-2">
@@ -165,7 +165,7 @@ const JobDetails = () => {
 
                 {/* Email */}
                 <div>
-                  <h5 className="text-xl md:text-3xl lg:text-xl font-bold uppercase tracking-wider text-gray-400">
+                  <h5 className="text-lg md:text-2xl lg:text-lg font-bold uppercase tracking-wider text-gray-400">
                     Contact Email
                   </h5>
 
@@ -190,7 +190,8 @@ const JobDetails = () => {
                 {/* Edit Job */}
                 <Link
                   to={`/addjob/edit/${jobDetails?.id}`}
-                  className="block w-full bg-gray-800 hover:bg-gray-900 text-white text-center font-bold py-2.5 px-4 rounded-lg transition duration-200 shadow-sm"
+                  className="block w-full bg-gray-800 hover:bg-gray-900 text-white text-center font-bold py-2.5 px-4 
+                  rounded-lg transition duration-200 shadow-sm text-base md:text-2xl lg:text-base"
                 >
                   Edit Job
                 </Link>
@@ -198,7 +199,8 @@ const JobDetails = () => {
                 {/* Delete Job */}
                 <button
                   type="button"
-                  className="block w-full bg-red-600 hover:bg-red-700 text-white font-bold py-2.5 px-4 rounded-lg transition duration-200 shadow-sm"
+                  className="block w-full bg-red-600 hover:bg-red-700 text-white font-bold py-2.5 px-4
+                   rounded-lg transition duration-200 shadow-sm text-base md:text-2xl lg:text-base"
                 >
                   Delete Job
                 </button>
