@@ -177,9 +177,17 @@ const JobDetails = () => {
 
               </div>
             </div>
-
+            
+             <Link
+                  to={`mailto:${jobDetails?.company?.email}`}
+                  className="block w-full bg-gray-800 hover:bg-gray-900 text-white text-center font-bold py-2.5 px-4 
+                  rounded-lg transition duration-200 shadow-sm text-base md:text-2xl lg:text-base"
+                >
+                  Apply Now
+             </Link>
             {/* Admin Management Card */}
-            <div className="bg-white p-6 rounded-lg shadow-md">
+            {/*
+              <div className="bg-white p-6 rounded-lg shadow-md">
 
               <h3 className="text-xl md:text-3xl lg:text-xl text-orange-600 font-bold mb-4 text-center">
                 Manage Job
@@ -187,7 +195,7 @@ const JobDetails = () => {
 
               <div className="space-y-3">
 
-                {/* Edit Job */}
+                
                 <Link
                   to={`/addjob/edit/${jobDetails?.id}`}
                   className="block w-full bg-gray-800 hover:bg-gray-900 text-white text-center font-bold py-2.5 px-4 
@@ -196,7 +204,7 @@ const JobDetails = () => {
                   Edit Job
                 </Link>
 
-                {/* Delete Job */}
+               
                 <button
                   type="button"
                   className="block w-full bg-red-600 hover:bg-red-700 text-white font-bold py-2.5 px-4
@@ -207,10 +215,11 @@ const JobDetails = () => {
 
               </div>
             </div>
-
+            */}
           </aside>
 
         </div>
+
       </div>
     </div>
     <Foot />
