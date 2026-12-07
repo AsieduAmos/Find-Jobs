@@ -180,10 +180,10 @@ const JobDetails = () => {
             
              <Link
                   to={`mailto:${jobDetails?.company?.email}`}
-                  className="block w-full bg-gray-800 hover:bg-gray-900 text-white text-center font-bold py-2.5 px-4 
-                  rounded-lg transition duration-200 shadow-sm text-base md:text-2xl lg:text-base"
+                  className="block w-full bg-blue-700 hover:bg-blue-950 text-white text-center font-bold py-2.5 px-4 
+                  rounded-lg transition duration-200 shadow-sm text-base md:text-2xl lg:text-base mt-18"
                 >
-                  Apply Now
+                  APPLY NOW
              </Link>
             {/* Admin Management Card */}
             {/*
