@@ -151,19 +151,18 @@ const JobDetails = () => {
             {/* Company Info Card */}
             <div className="bg-white p-6 rounded-lg shadow-md">
 
-              <h3 className="text-xl md:text-3xl lg:text-xl text-orange-600 font-bold mb-4 border-b pb-2">
-                Company Information
+              <h3 className=" text-center text-xl md:text-3xl lg:text-xl text-orange-600 font-bold mb-4  pb-2">
+              COMPANY NAME
               </h3>
-              <h2 className='text-lg md:text-2xl lg:text-lg font-bold text-gray-400 mb-2'>
+              {/*<h2 className='text-lg md:text-2xl lg:text-lg font-bold text-gray-400 mb-2'>
                 COMPANY NAME
               </h2>
-              <h4 className="text-lg md:text-2xl lg:text-lg  text-black font-medium mb-2">
+              */}
+              <h4 className="text-center text-lg md:text-2xl lg:text-lg  text-black font-medium mb-2">
                 {jobDetails?.company?.name || 'Company name not available'}
               </h4>
 
-              <div className="space-y-3 pt-2">
-
-                {/* Email */}
+              {/*<div className="space-y-3 pt-2">
                 <div>
                   <h5 className="text-lg md:text-2xl lg:text-lg font-bold uppercase tracking-wider text-gray-400">
                     Contact Email
@@ -174,8 +173,7 @@ const JobDetails = () => {
                     {jobDetails?.company?.email || 'Email not available'}
                   </p>
                 </div>
-
-              </div>
+              </div> */} 
             </div>
             
              <Link
