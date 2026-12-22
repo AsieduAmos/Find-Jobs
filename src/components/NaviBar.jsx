@@ -24,7 +24,7 @@ const NaviBar = () => {
                object-contain" src={FJ} alt="Find Job Logo" />
             </Link> */}
 
-            <Link to="/" className=" font-bold lg:text-2xl md:text-3xl text-3xl tracking-tight">
+            <Link to="/" className=" font-bold lg:text-2xl md:text-3xl text-2xl tracking-tight">
               FindJob
             </Link>
           </div>
@@ -48,7 +48,7 @@ const NaviBar = () => {
          
 
           {/* Mobile Hamburger Button */}
-          <div className="flex lg:hidden ml-55 md:ml-130">
+          <div className="flex lg:hidden ml-50 md:ml-130">
             <button
               onClick={() => setIsOpen(!isOpen)}
               type="button"
