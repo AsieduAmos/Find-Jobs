@@ -12,10 +12,10 @@ const PostJob = () => {
 
           {/*Mobile view*/}
           <div className='lg:hidden flex flex-col px-2 md:px-8 text-lg md:text-2xl'>
-            <p className=' text-3xl md:text-5xl font-bold '>
+            <h1 className=' text-3xl md:text-5xl font-bold tracking-tighter '>
             Discover the Perfect <span className='text-orange-600'>Job Board </span> for
             Your Career or Hiring Needs
-          </p>
+          </h1>
            <p className='pt-10 text-slate-700'>
             Easily Search and Explore Top-rated Job </p>
             <p className='text-slate-700'> Boards Tailored to Every Industry Whether </p>
