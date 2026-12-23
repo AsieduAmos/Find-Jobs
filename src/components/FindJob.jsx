@@ -14,8 +14,18 @@ const FindJob = () => {
            <p className='pt-6 text-slate-700'>
             Know Your Worth And Explore All the Most Exciting Job Roles That Perfectly Fit Your Skills
           </p>
-          
           </div>
+
+          {/*Mobile view*/}
+          <div className='lg:hidden flex flex-col px-4 md:px-8 text-lg md:text-2xl'>
+            <h2 className=' text-3xl md:text-5xl font-bold tracking-tighter '>
+             <span className='text-orange-600'> Modernizing</span> the Job Search Experience
+            Find Your Dream Job
+          </h2>
+           <p className='pt-10 text-slate-700'>
+             Know Your Worth And Explore All the Most Exciting Job Roles That Perfectly Fit Your Skills </p>
+          </div>
+
       </div>
 
 
