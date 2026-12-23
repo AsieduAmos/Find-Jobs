@@ -17,9 +17,9 @@ const PostJob = () => {
             Your Career or Hiring Needs
           </p>
            <p className='pt-10 text-slate-700'>
-            Easily Search, Compare, and Explore Top-rated  </p>
-            <p className='text-slate-700'>Job Boards Tailored to Every Industry Whether  </p>
-          <p className='text-slate-700'>You are Hiring or Searching for your Next Big Opportunity</p>
+            Easily Search and Explore Top-rated Job </p>
+            <p className='text-slate-700'> Boards Tailored to Every Industry Whether </p>
+          <p className='text-slate-700'>You are Hiring or Searching for your Next <br /> Big Opportunity</p>
           </div>
 
             {/*Desktop view*/}
