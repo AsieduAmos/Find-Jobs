@@ -1,39 +1,58 @@
 import React from 'react'
 import { Link } from 'react-router-dom' 
+import man from '../images/man.png'
+
 
 const PostJob = () => {
   return (
     <>
-      <div className='grid grid-cols-1 md:grid-cols-1 lg:grid-cols-2 sm:mt-20 mt-10 px-1 pt-3 bg-stone-200 sm:h-120 h-180'>
-     <div className='bg-stone-500 sm:h-105 h-105 lg:h-[28rem] '>
-        <div className='sm:my-2 my-2 mx-3 sm:pl-8 pl-1 h-100 lg:h-108 bg-white shadow-2xl rounded-lg'>
-          <h2 className='text-2xl md:text-4xl lg:text-4xl font-bold text-orange-400 pt-15 md:pt-12 lg:pt-30  pb-4 px-4 mb-4 max-w-7xl mx-auto'>
-          Streamline Your Hiring Process
-          </h2>
-          <p className='text-base md:text-2xl lg:text-base text-stone-700 font-normal leading-relaxed 
-             px-6 max-w-7xl mx-auto'>
-             Post your job vacancies and connect with qualified employees. 
-            Our platform is designed to help you find  the ideal candidate for your organization. 
+
+      <div>
+        <div className='text-center lg:mt-20 mt-40  '>
+
+          {/*Mobile view*/}
+          <div className='lg:hidden flex flex-col px-2 md:px-8 text-lg md:text-2xl'>
+            <p className=' text-3xl md:text-5xl font-bold '>
+            Discover the Perfect <span className='text-orange-600'>Job Board </span> for
+            Your Career or Hiring Needs
           </p>
-           <div className="mt-10 md:mt-14 lg:mt-12 text-center  ">
-             <Link to="/Addjob" className="inline-block bg-orange-400 text-white font-medium text-2xl md:text-3xl lg:text-xl 
-               px-12 md:px-20 lg:px-10 py-3 md:py-4 lg:py-2 rounded-xl shadow-lg hover:bg-orange-700 transition duration-300 ease-in-out">
+           <p className='pt-10 text-slate-700'>
+            Easily search, compare, and explore top-rated job </p>
+            <p className='text-slate-700'> boards tailored to every industry whether you are </p>
+          <p className='text-slate-700'> hiring or searching for your next bog opportunity</p>
+          </div>
+
+            {/*Desktop view*/}
+          <div className='hidden lg:flex flex-col'>
+            <p className='text-4xl font-bold '>
+             Discover the Perfect <span className='text-orange-600'>Job Board </span> for
+            </p>
+          <p className='lg:text-4xl text-3xl pt-5 font-bold'> Your Career or Hiring Needs</p>
+           <p className='pt-10 text-slate-700'>
+            Easily search, compare, and explore top-rated job boards tailored to every industry
+          </p>
+          <p className='text-slate-700'>whether you are hiring or searching for your next bog opportunity</p>
+          </div>
+          
+         
+        </div>
+
+       <div className='lg:ml-100 mx-6 md:mx-30 '>
+          <img className='lg:w-3/5 w-full h-70 md:h-90 pointer-events-none select-none'
+        src={man} alt="man and woman looking on a laptop" />
+       </div>
+       <div className="mt-10 md:mt-14 lg:mt-12 text-center  ">
+        <p className='text-slate-800 lg:mb-8 mb-10 lg:text-base md:text-2xl'>
+          Post Your Job Vacancies and Connect with Qualified Employees
+        </p>
+             <Link to="/Addjob" className=" w-4/5 lg:w-1/5 md:w-3/5 inline-block bg-white text-2xl md:text-3xl lg:text-base font-semibold hover:text-lg border border-stone-200
+               px-16 py-3 md:py-4 lg:py-2 shadow-lg transition duration-300 ease-in-out text-slate-900">
               Add Job
             </Link>
           </div>
-        </div>
-       </div>
-       <div className="w-full aspect-[4/3] sm:aspect-video md:h-96 lg:h-[28rem] bg-[url('/src/images/employer.png')]
-            bg-cover bg-center bg-no-repeat relative flex flex-col justify-end md:block image-render-auto ">
-        <div className="text-center bg-white text-orange-400 sm:w-3/5 w-full mt-0 md:mt-16 lg:mt-14 h-18 md:h-26 lg:h-18 sm:ml-38 ml-1 shadow-2xl
-           mb-24 rounded-lg"> 
-            <p className="text-base sm:text-lg md:text-2xl lg:text-sm font-semibold leading-relaxed sm:py-6 py-2 ">
-                   Connect with the right talent for your organization
-               </p>
-         </div>
-       </div>
-     
-  </div>   
+
+      </div>
+
     </>
   )
 }
