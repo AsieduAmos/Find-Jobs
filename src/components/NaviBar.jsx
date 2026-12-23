@@ -9,8 +9,8 @@ const NaviBar = () => {
   // consistent styling across mobile and desktop
   const activeStyle = ({ isActive }) => 
     isActive 
-      ? ' text-orange-600 font-medium text-base  text-center rounded-md cursor-pointer transition duration-300 ease-in-out'
-      : ' border border-white font-semibold text-lg lg:text-base hover:text-lg text-center rounded-md cursor-pointer transition duration-300 ease-in-out';
+      ? ' text-orange-600 font-semibold text-base cursor-pointer transition duration-300 ease-in-out'
+      : ' font-semibold text-base hover:text-lg  cursor-pointer transition duration-300 ease-in-out ';
   
   return (
     <nav className="fixed top-0 left-0 w-full shadow-xl bg-white z-50 mb-20 ">
