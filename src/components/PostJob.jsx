@@ -8,7 +8,7 @@ const PostJob = () => {
     <>
 
       <div>
-        <div className='text-center lg:mt-20 mt-40  '>
+        <div className='text-center lg:mt-40 mt-50  '>
 
           {/*Mobile view*/}
           <div className='lg:hidden flex flex-col px-2 md:px-8 text-lg md:text-2xl'>
