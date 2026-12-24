@@ -23,7 +23,7 @@ const JobPage = ({ isHome = false }) => {
         }))
 
         // If this is the home page, only show 3 jobs
-        setJobDetails(isHome ? filteredData.slice(0, 12) : filteredData)
+        setJobDetails(isHome ? filteredData.slice(0, 10) : filteredData)
       } catch (error) {
         console.error('Error fetching job details:', error)
       } finally {
@@ -37,17 +37,17 @@ const JobPage = ({ isHome = false }) => {
   return (
 <>
   <NaviBar />
-    <section className="bg-slate-100 py-12">
+    <section className="pt-10 ">
       {/* Dynamic Heading Section */}
-      <div className="bg-stone-100 shadow-sm mb-4">
-        <h2 className="font-bold text-3xl md:text-5xl lg:text-3xl text-center text-orange-600 py-8 px-4 max-w-7xl 
+      <div className="mb-4 mt-6">
+        <h2 className="font-bold text-3xl md:text-5xl lg:text-3xl text-center text-orange-600 pt-10 pb-6 px-4 max-w-7xl 
            mx-auto">
-          {isHome ? 'Recent Job Posts' : 'Browse Jobs'}
+          {isHome ? 'Recent Jobs ' : 'Browse Jobs'}
         </h2>
       </div>
 
       {/* Outer Layout Wrapper */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-14">
         {loading ? (
           <div className="text-center py-20 text-gray-600 font-medium text-lg animate-pulse">
             Loading jobs...
@@ -66,31 +66,33 @@ const JobPage = ({ isHome = false }) => {
               >
                 {/* Main Card Content */}
                 <div>
-                  <div className="flex justify-between items-start gap-2 mb-3">
-                    <h3 className="text-xl md:text-2xl lg:text-xl text-stone-800 font-bold leading-snug">
+                  <h3 className="text-xl md:text-2xl lg:text-xl text-center mb-2 font-bold leading-snug">
                       {jobDetail.title || 'Untitled Job'}
-                    </h3>
+                  </h3>
 
-                    <span className="inline-block bg-gray-100 text-gray-600 text-xs md:text-lg lg:text-xs px-2.5 md:px-3 lg:px-2.5
-                     py-1 md:py-2 lg:py-1 rounded-full font-medium whitespace-nowrap">
+                  <p className="mb-4 text-base md:text-xl lg:text-base text-slate-700 font-normal leading-relaxed">
+                    {jobDetail.description
+                      ? `${jobDetail.description.slice(0, 70)}...`
+                      : 'No description available'}
+                  </p>
+
+                  <div className="flex lg:gap-30 md:pag-10 gap-20 pt-2 ">
+                    <span className="inline-block text-orange-600 text-base md:text-lg lg:text-xs 
+                    px-2.5 md:px-3 lg:px-2.5 py-1 md:py-2 lg:py-1 rounded-xl font-medium whitespace-nowrap">
                       {jobDetail.type || 'Full Time'}
+                    </span>
+                    <span className="font-semibold lg:text-xs text-base text-orange-600">
+                      {jobDetail.salary || 'Salary not specified'}
                     </span>
                   </div>
 
-                  <p className="mb-4 text-base md:text-xl lg:text-base text-stone-700 font-normal leading-relaxed">
-                    {jobDetail.description
-                      ? `${jobDetail.description.slice(0, 90)}...`
-                      : 'No description available'}
-                  </p>
                 </div>
+               
 
                 {/* Card Footer Details */}
-                <div className="mt-4 border-t border-gray-100 pt-4">
-                  <div className="flex justify-between items-center text-xs md:text-lg lg:text-xs mb-4">
-                    <span className="font-semibold text-indigo-700">
-                      {jobDetail.salary || 'Salary not specified'}
-                    </span>
+                <div className="mt-2 border-t border-gray-100 pt-4">
 
+                  <div className="flex justify-between items-center text-base md:text-lg lg:text-sm mb-4">
                     <div className="text-red-600 flex items-center gap-1 font-medium max-w-[150px] truncate">
                       <FaMapMarker className="flex-shrink-0 text-xs" />
 
@@ -101,15 +103,16 @@ const JobPage = ({ isHome = false }) => {
                         {jobDetail.location || 'Location not specified'}
                       </span>
                     </div>
-                  </div>
-
-                  <Link
+                     <Link
                     to={`/jobpage/${jobDetail.id}`}
-                    className="block w-full text-center text-black py-2 px-4 rounded-lg bg-orange-400 hover:bg-orange-600 
+                    className="block w-2/6 hover:w-3/6 text-center text-white py-2 px-4 rounded-lg bg-orange-600 hover:lg:text-base 
                     transition text-sm md:text-lg lg:text-sm font-bold shadow-sm"
                   >
                     Read More
                   </Link>
+                  </div>
+                
+                 
                 </div>
               </div>
             ))}
