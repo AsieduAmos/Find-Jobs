@@ -256,24 +256,24 @@ const AddJob = () => {
               value={salary}
               onChange={(e) => setSalary(e.target.value)}
             >
-              <option value="GH 1,000 - GH 2,000">
-                GH 1,000 - GH 2,000
+              <option value="₵1,000-₵2,000">
+                ₵1,000-₵2,000/month
               </option>
 
-              <option value="GH 2,000 - GH 4,000">
-                GH 2,000 - GH 4,000
+              <option value="₵2,000-₵4,000">
+                ₵2,000-₵4,000/month
               </option>
 
-              <option value="GH 4,000 - GH 6,000">
-                GH 4,000 - GH 6,000
+              <option value="₵4,000-₵6,000">
+                ₵4,000-₵6,000/month
               </option>
 
-              <option value="GH 7,000 - GH 9,000">
-                GH 7,000 - GH 9,000
+              <option value="₵7,000-₵9,000">
+                ₵7,000-₵9,000/month
               </option>
 
-              <option value="Negotiable">
-                Negotiable
+              <option value=" Above ₵10,000">
+                Above ₵10,000/month
               </option>
             </select>
           </div>
