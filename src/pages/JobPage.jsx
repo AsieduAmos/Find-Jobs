@@ -82,7 +82,7 @@ const JobPage = ({ isHome = false }) => {
                       {jobDetail.type || 'Full Time'}
                     </span>
                     <span className="font-semibold lg:text-xs text-base text-orange-600">
-                      {jobDetail.salary || 'Salary not specified'}
+                      {jobDetail.salary || 'Salary not specified'}/month
                     </span>
                   </div>
 
