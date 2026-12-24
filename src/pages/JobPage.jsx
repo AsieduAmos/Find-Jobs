@@ -37,7 +37,7 @@ const JobPage = ({ isHome = false }) => {
   return (
 <>
   <NaviBar />
-    <section className="pt-10 ">
+    <section className="pt-10 bg-amber-50 ">
       {/* Dynamic Heading Section */}
       <div className="mb-4 mt-6">
         <h2 className="font-bold text-3xl md:text-5xl lg:text-3xl text-center text-orange-600 pt-10 pb-6 px-4 max-w-7xl 
