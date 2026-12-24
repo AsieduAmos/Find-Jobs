@@ -90,7 +90,7 @@ const JobPage = ({ isHome = false }) => {
                
 
                 {/* Card Footer Details */}
-                <div className="mt-2 border-t border-gray-100 pt-4">
+                <div className="mt-2 border-t border-slate-500 pt-4">
 
                   <div className="flex justify-between items-center text-base md:text-lg lg:text-sm mb-4">
                     <div className="text-red-600 flex items-center gap-1 font-medium max-w-[150px] truncate">
