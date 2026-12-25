@@ -23,7 +23,7 @@ const HomePage = () => {
     <div className="mb-12 mt-2 text-center px-4">
      <Link
        to="/jobpage"
-       className="inline-block w-4/5 lg:w-1/5 md:w-3/5 lg:w-2/8 py-3 md:py-5 lg:py-3 px-4 md:px-3 
+       className="inline-block w-4/5 lg:w-1/5 md:w-3/5 py-3 md:py-5 lg:py-3 px-4 md:px-3 
          bg-black text-white transition text-xl md:text-3xl lg:text-base hover:text-lg font-bold shadow-sm"
       >
         Browse More Jobs
