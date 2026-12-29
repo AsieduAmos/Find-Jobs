@@ -88,7 +88,7 @@ const JobDetails = () => {
             to="/jobpage"
             className="inline-flex items-center text-sm md:text-xl lg:text-base hover:text-lg font-bold  transition-colors"
           >
-            <FaArrowLeft className="mr-2 " />
+            <FaArrowLeft className="mr-2 ml-6 " />
             Back to Browse Jobs
           </Link>
         </div>
@@ -107,9 +107,9 @@ const JobDetails = () => {
                 {jobDetails?.description || 'No description available.'}
               </p>
 
-              <div className='flex lg:gap-16 gap-6 text-sm md:text-lg lg:text-sm font-semibold'>
+              <div className='flex lg:gap-16 gap-12 text-sm md:text-lg lg:text-sm font-semibold'>
 
-                <div className=" lg:ml-30 ml-4 text-red-600 flex items-center gap-1 font-medium  truncate">
+                <div className=" lg:ml-30 ml-13 text-red-600 flex items-center gap-1 font-medium  truncate">
                    <FaMapMarker className=" flex-shrink-0 text-xs" />
                    <p >
                      {jobDetails?.location || 'Location not specified'}
@@ -120,11 +120,15 @@ const JobDetails = () => {
                 {jobDetails?.type || 'Job'}
               </span>
 
-              <p className="text-orange-500 font-semibold text-sm md:text-xl lg:text-sm ">
+              <p className="lg:flex hidden text-orange-500 font-semibold text-sm md:text-xl lg:text-sm ">
                 {jobDetails?.salary || 'Salary not specified'}/month
               </p>
               
              </div>
+
+              <p className="lg:hidden text-orange-500 font-semibold text-sm md:text-xl lg:text-sm ">
+                {jobDetails?.salary || 'Salary not specified'}/month
+              </p>
 
               <h3 className=" text-center text-xl md:text-3xl lg:text-xl text-orange-600 font-bold mb-2 mt-10">
               Company Name
