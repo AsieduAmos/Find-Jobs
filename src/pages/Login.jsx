@@ -68,7 +68,7 @@ const continueWithGoogle = async (e) => {
 <div className='bg-amber-50'>
    <AuthNaviBar />
  
-    <div className='mx-auto relative mx-6 sm:w-full shadow-lg
+    <div className='mx-auto relative mx-6 sm:w-full 
              md:w-4/5 lg:w-2/5 sm:mt-10 md:mt-30 lg:mt-10 lg:mb-30 md:mb-20 sm:mb-10'>
          <form onSubmit={handleLogin}
             className='space-y-6 px-5 py-12 w-full text-slate-700'>
