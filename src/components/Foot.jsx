@@ -9,7 +9,7 @@ const Foot = () => {
   return (
     <>
 
-      <footer className="w-full mt-auto bg-gradient-to-b from-orange-500 to-orange-900 flex flex-col items-center">
+      <footer className="w-full mt-auto bg-black flex flex-col items-center">
         <div className="grid grid-cols-1 md:grid-cols-[1fr_2fr_1fr] gap-4 w-full max-w-6xl px-6 py-10">
 
            {/* Contact Us Section */}
