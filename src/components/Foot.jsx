@@ -14,7 +14,7 @@ const Foot = () => {
 
            {/* Contact Us Section */}
           <div className=" text-white flex flex-col justify-start space-y-2">
-            <h2 className="text-2xl md:text-2xl lg:text-xl font-small pb-2 px-4 text-center 
+            <h2 className="text-2xl md:text-2xl lg:text-lg font-semibold pb-2 px-4 text-center 
                 ">
               CONTACT US
             </h2>
@@ -35,7 +35,7 @@ const Foot = () => {
           
           {/* About Us Section */}
           <div className=" text-white flex flex-col justify-start">
-            <h2 className="text-2xl md:text-2xl lg:text-xl font-small pb-2 px-4 text-center 
+            <h2 className="text-2xl md:text-2xl lg:text-lg font-semibold pb-2 px-4 text-center 
                 ">
               ABOUT US
             </h2>
@@ -50,20 +50,32 @@ const Foot = () => {
           </div>
 
          <div className=" text-white flex flex-col ">
-            <h2 className="text-2xl md:text-2xl lg:text-xl font-small pb-2 text-center 
+            <h2 className="text-2xl md:text-2xl lg:text-lg font-semibold pb-2 text-center 
                  ">
                  ALTERNATIVE LINKS
             </h2>
-             <div className=" text-center font-style: italic ">
-             <Link to="/Addjob" className="inline-block text-white  text-base md:text-lg 
+             <div className=" text-center  ">
+             <Link to="/Addjob" className="inline-block text-white  text-base  
+                  transition duration-300 ease-in-out">
+                Home
+             </Link>
+          </div>
+           <div className=" text-center  ">
+             <Link to="/Addjob" className="inline-block text-white  text-base  
                   transition duration-300 ease-in-out">
                 Add Job
              </Link>
           </div>
-           <div className=" text-center font-style: italic ">
-                 <Link to="/jobpage" className="inline-block text-white text-base md:text-lg 
+             <div className=" text-center  ">
+             <Link to="/Addjob" className="inline-block text-white  text-base  
+                  transition duration-300 ease-in-out">
+                Jobs
+             </Link>
+          </div>
+           <div className=" text-center  ">
+                 <Link to="/jobpage" className="inline-block text-white text-base  
                         transition duration-300 ease-in-out">
-                         Find Job
+                         About Us
                  </Link>
             </div>
         </div>
