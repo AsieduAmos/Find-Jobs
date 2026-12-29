@@ -54,18 +54,19 @@ const SignUp = () => {
   return (
    
 <>
+<div className='bg-amber-50'>
     <AuthNaviBar />
  
-    <div className='mx-auto bg-slate-500 rounded-lg shadow-2xl relative mx-6 sm:w-full md:w-4/5 lg:w-2/5
+    <div className='mx-auto relative mx-6 sm:w-full md:w-4/5 lg:w-2/5
          sm:mt-10 md:mt-30 lg:mt-10 lg:mb-30 md:mb-20 sm:mb-10'>
       <form onSubmit={handleSignUp}
-          className='space-y-6 px-5 py-12 bg-stone-100 w-full text-stone-700'>
+          className='space-y-6 px-5 py-12 w-full text-slate-700'>
            
         <div className='text-center mb-10'>
-           <p className='text-4xl md:text-6xl lg:text-4xl font-bold text-stone-600 mt-6'>
+           <p className='text-4xl md:text-6xl lg:text-4xl font-bold mt-6 text-black'>
               Sign Up
            </p>
-           <p className='text-stone-500 text-base md:text-3xl lg:text-base '>
+           <p className=' text-base md:text-3xl lg:text-base '>
               Fields marked (*) are mandatory
            </p>
         </div>
@@ -134,24 +135,26 @@ const SignUp = () => {
 
        <div className=' items-center'>
            <button
-               type='submit' className='text-white bg-blue-400 hover:shadow-xl cursor-pointer text-sm lg:text-sm md:text-2xl
-               border-white px-8 lg:px-8 md:px-14 py-3 lg:py-3 md:py-6 mt-4 lg:ml-50 ml-30 md:ml-50' 
+               type='submit' className=' bg-white hover:shadow-xl cursor-pointer text-sm lg:text-sm md:text-2xl
+               border border-stone-200 px-8 lg:px-8 md:px-14 py-3 lg:py-3 md:py-6 mt-4 lg:ml-50 ml-30 md:ml-50
+               hover:text-base font-semibold text-black' 
                onClick={handleSignUp}>
                CREATE
            </button>
 
        </div>
-           <h2 className='lg:ml-60 ml-40 md:ml-70 text-lg lg:text-lg md:text-3xl'>OR</h2>
+           <h2 className='lg:ml-60 ml-40 md:ml-70 text-lg lg:text-lg md:text-3xl text-black'>OR</h2>
         <div>
             <button 
-            className=' text-stone-600 hover:text-red-500 text-lg lg:text-lg md:text-3xl bg-white hover:bg-stone-200 cursor-pointer 
-                 lg:ml-30 ml-5 md:ml-20 border-white px-14 py-3 mt-6 lg:py-3 md:py-6 mb-2 border rounded-md'
+            className='text-black hover:text-xl hover:text-red-500 text-lg lg:text-lg md:text-3xl bg-white cursor-pointer 
+                 lg:ml-30 ml-5 md:ml-20 border-white px-14 py-3 mt-4 lg:py-3 md:py-6 mb-2 border rounded-md border border-stone-200'
                onClick={continueWithGoogle}>
               Continue with Google
            
             </button>
         </div>
    </form> 
+ </div>
  </div>
 </>
   )
