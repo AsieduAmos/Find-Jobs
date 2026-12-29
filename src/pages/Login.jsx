@@ -64,20 +64,21 @@ const continueWithGoogle = async (e) => {
 
 
     return (
-<>
+< >
+<div className='bg-amber-50'>
    <AuthNaviBar />
  
-    <div className='mx-auto bg-slate-500 rounded-lg shadow-2xl relative mx-6 sm:w-full
+    <div className='mx-auto relative mx-6 sm:w-full shadow-lg
              md:w-4/5 lg:w-2/5 sm:mt-10 md:mt-30 lg:mt-10 lg:mb-30 md:mb-20 sm:mb-10'>
          <form onSubmit={handleLogin}
-            className='space-y-6 px-5 py-12 bg-stone-100 w-full text-stone-700'>
+            className='space-y-6 px-5 py-12 w-full text-slate-700'>
            <div className='text-center mb-10'> 
-            <p className='text-4xl md:text-6xl lg:text-4xl font-bold text-stone-600 mt-6 '>
+            <p className='text-4xl md:text-6xl lg:text-4xl font-bold text-black mt-6 '>
               Sign In
             </p>
             
 
-             <div className='text-stone-500 text-base md:text-3xl lg:text-base mt-2 '>If you have not created an account yet, then please{' '}
+             <div className='text-slate-700 text-base md:text-3xl lg:text-base mt-2 '>If you have not created an account yet, then please{' '}
              <Link to='/SignUp' className='hover:underline text-red-600 '
             > sing up</Link>{' '} first
              </div>
@@ -122,14 +123,14 @@ const continueWithGoogle = async (e) => {
            <button
                type='submit'
                disabled={loading}
-               className=' text-white bg-blue-400 hover:shadow-xl cursor-pointer text-sm lg:text-sm md:text-2xl
-               border-white px-8 lg:px-8 md:px-8 py-3 lg:py-3 md:py-6 mt-4 mb-2' >
+               className=' text-black bg-white hover:shadow-xl cursor-pointer text-sm lg:text-sm md:text-2xl
+              border border-stone-200 px-8 lg:px-8 md:px-8 py-3 lg:py-3 md:py-6 mt-4 mb-2 font-semibold hover:text-base' >
                {loading ? 'Signing in...' : 'SIGN IN'}
                
            </button>
 
-         <div className='text-white bg-green-600 hover:shadow-xl cursor-pointer text-sm lg:text-sm md:text-2xl
-               border-white px-8 lg:px-8 md:px-8 py-3 lg:py-3 md:py-6 mt-4 mb-2 '>
+         <div className='text-white bg-black hover:shadow-xl cursor-pointer text-sm lg:text-sm md:text-2xl
+               hover:text-base px-8 lg:px-8 md:px-8 py-3 lg:py-3 md:py-6 mt-4 mb-2 '>
              <Link to='/resetpassword'
             > FORGOT PASSWORD?
             </Link> 
@@ -149,7 +150,7 @@ const continueWithGoogle = async (e) => {
         
         </form> 
       </div>
-  
+  </div>
    
 </>
   )
