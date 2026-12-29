@@ -107,9 +107,9 @@ const JobDetails = () => {
                 {jobDetails?.description || 'No description available.'}
               </p>
 
-              <div className='flex lg:gap-16 gap-12 text-sm md:text-lg lg:text-sm font-semibold'>
+              <div className='flex lg:gap-16 gap-20 text-sm md:text-lg lg:text-sm font-semibold'>
 
-                <div className=" lg:ml-30 ml-13 text-red-600 flex items-center gap-1 font-medium  truncate">
+                <div className=" lg:ml-30 ml-8 text-red-600 flex items-center gap-1 font-medium  truncate">
                    <FaMapMarker className=" flex-shrink-0 text-xs" />
                    <p >
                      {jobDetails?.location || 'Location not specified'}
