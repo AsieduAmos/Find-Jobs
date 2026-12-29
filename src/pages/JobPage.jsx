@@ -42,12 +42,12 @@ const JobPage = ({ isHome = false }) => {
       <div className="mb-4 mt-6">
         <h2 className="font-bold text-3xl md:text-5xl lg:text-3xl text-center text-orange-600 pt-10 pb-6 px-4 max-w-7xl 
            mx-auto">
-          {isHome ? 'Recent Jobs ' : 'Browse Jobs'}
+          {isHome ? 'Recent Jobs ' : 'Find Your Dream Job'}
         </h2>
       </div>
 
       {/* Outer Layout Wrapper */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-14">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
         {loading ? (
           <div className="text-center py-20 text-gray-600 font-medium text-lg animate-pulse">
             Loading jobs...
@@ -61,7 +61,7 @@ const JobPage = ({ isHome = false }) => {
             {jobDetails.map((jobDetail) => (
               <div
                 key={jobDetail.id}
-                className="flex flex-col justify-between p-6 rounded-xl shadow-md bg-white border border-gray-100 hover:shadow-lg 
+                className="flex flex-col justify-between p-6 rounded-xl bg-white hover:shadow-lg 
                   transition duration-200"
               >
                 {/* Main Card Content */}
