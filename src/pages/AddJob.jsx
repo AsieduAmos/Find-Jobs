@@ -113,6 +113,8 @@ const AddJob = () => {
 
   return (
 <>
+
+<div className='bg-amber-50'>
     <NaviBar />
 
      {/* Login Required Popup Modal */}
@@ -141,11 +143,11 @@ const AddJob = () => {
       )}
 
 
-    <section className="bg-slate-50 min-h-screen py-10 px-4 sm:px-2 mt-12">
+    <section className="bg-amber-50 min-h-screen py-10 px-4 sm:px-2 mt-12 text-slate-700">
 
       {/* Header */}
-      <section className="py-2 md:py-6 px-6 sm:px-12 text-center mx-auto shadow-xl">
-        <h2 className="font-bold lg:text-3xl sm:text-2xl md:text-4xl text-orange-600">
+      <section className="py-2 md:py-6 px-6 sm:px-12 text-center mx-auto ">
+        <h2 className="font-bold lg:text-3xl sm:text-2xl md:text-4xl text-black">
           Add New Job
         </h2>
 
@@ -155,7 +157,7 @@ const AddJob = () => {
       </section>
 
       {/* Form Card */}
-      <div className="lg:max-w-lg md:max-w-2xl mx-auto bg-white p-5 sm:p-8 shadow-xl border border-gray-100">
+      <div className="lg:max-w-lg md:max-w-2xl mx-auto  p-5 sm:p-8  border border-gray-100">
 
         {/* Error Message */}
         {error && (
@@ -303,7 +305,7 @@ const AddJob = () => {
 
           {/* Company Section */}
           <div className="border-t border-gray-100 pt-5 my-4">
-            <h3 className="lg:text-3xl sm:text-2xl md:text-4xl font-bold text-orange-600 text-center">
+            <h3 className="lg:text-3xl sm:text-2xl md:text-4xl font-bold text-orange-500 text-center">
               Company Details
             </h3>
           </div>
@@ -378,7 +380,7 @@ const AddJob = () => {
             <button
               type="submit"
               disabled={loading}
-              className="bg-orange-600 text-white font-bold py-3 px-12 rounded-lg shadow-xl hover:bg-orange-800 focus:ring-4
+              className="bg-black text-white font-bold py-3 px-12 rounded-lg shadow-xl hover:text-base focus:ring-4
                focus:ring-indigo-100 transition duration-200 lg:text-sm sm:text-sm md:text-3xl disabled:bg-gray-400 disabled:cursor-not-allowed"
             >
               {loading ? 'Posting...' : 'Post Job'}
@@ -389,7 +391,7 @@ const AddJob = () => {
       </div>
     </section>
     <Foot />
-
+</div>
 </>    
   )
 }
