@@ -55,7 +55,7 @@ const Foot = () => {
                  ALTERNATIVE LINKS
             </h2>
              <div className=" text-center  ">
-             <Link to="/Addjob" className="inline-block text-white  text-base  
+             <Link to="/" className="inline-block text-white  text-base  
                   transition duration-300 ease-in-out">
                 Home
              </Link>
@@ -73,7 +73,7 @@ const Foot = () => {
              </Link>
           </div>
            <div className=" text-center  ">
-                 <Link to="/jobpage" className="inline-block text-white text-base  
+                 <Link to="/AboutUs" className="inline-block text-white text-base  
                         transition duration-300 ease-in-out">
                          About Us
                  </Link>
