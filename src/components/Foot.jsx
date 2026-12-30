@@ -46,7 +46,12 @@ const Foot = () => {
               filter open positions, alongside a dedicated employer dashboard to seamlessly add 
               and publish available job vacancies. With a focus on user experience, FINDJOB aims 
               to streamline the job search and hiring process for both parties.
+              
             </p>
+            <Link to="/aboutus"
+              className=' ml-4 text-orange-600 text-base sm:text-lg md:text-xl lg:text-sm'>
+              Read more ....
+              </Link>
           </div>
 
          <div className=" text-white flex flex-col ">
