@@ -1,5 +1,6 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
+import youngmw from '../images/youngmw.png'
 
 const FindJob = () => {
   return (
@@ -22,9 +23,17 @@ const FindJob = () => {
           {/*Mobile view*/}
           <div className='lg:hidden flex flex-col px-4 md:px-8 text-lg md:text-2xl'>
             
-           <p className='pt-8 px-8 text-slate-700'>
+           <p className='pt-8 px-8 text-slate-700 '>
              Know Your Worth And Explore All the Most Exciting Job Roles That Perfectly Fit Your Skills </p>
           </div>
+            <div className='lg:ml-100 mx-6 md:mx-30 mt-6'>
+                    <img className='lg:w-3/5 w-full h-70 md:h-90 pointer-events-none select-none'
+                  src={youngmw} alt="youngman looking on phone" />
+            </div>
+
+            <p className='text-slate-700 lg:text-base md:text-2xl pt-6'>
+            Skip The Stress In Finding Job
+          </p>
 
       </div>
 
