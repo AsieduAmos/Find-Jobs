@@ -76,7 +76,7 @@ const JobPage = ({ isHome = false }) => {
                       : 'No description available'}
                   </p>
 
-                  <div className="flex lg:gap-30 md:pag-4 gap-18 pt-2 ">
+                  <div className="flex lg:gap-30 md:pag-4 gap-14 pt-2 ">
                     <span className="inline-block text-orange-600 text-base md:text-lg lg:text-xs 
                        rounded-xl font-medium whitespace-nowrap">
                       {jobDetail.type || 'Full Time'}
