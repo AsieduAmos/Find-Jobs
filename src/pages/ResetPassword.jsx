@@ -4,11 +4,13 @@ import AuthNaviBar from '../components/AuthNavBar'
 const ResetPassword = () => {
   return (
   <>
-     <AuthNaviBar />
-     <div className='mx-auto bg-slate-500 rounded-lg shadow-2xl relative mx-6 sm:w-full md:w-5/6 lg:w-2/5 mt-20'>
-        <form className='space-y-7 px-5 py-10 bg-white w-full text-stone-600'>
+    <div className='bg-amber-50'>
+
+       <AuthNaviBar />
+     <div className='mx-auto relative mx-6 sm:w-full md:w-5/6 lg:w-2/5 mt-20'>
+        <form className='space-y-7 px-5 py-10 w-full '>
           <p className='text-4xl md:text-6xl lg:text-4xl font-bold font-bold text-center mt-8'>Password Reset</p>
-          <p className='text-base md:text-2xl lg:text-base'>
+          <p className='text-base md:text-2xl lg:text-base text-slate-700'>
               Forgot your password? Enter your E-mail address below. 
               we will send an email to help  you reset it.
           </p>
@@ -26,7 +28,7 @@ const ResetPassword = () => {
 
          <div className=''>
            <button
-               type='submit' className=' text-white hover:text-indigo-900 font-bold bg-green-600 hover:bg-white
+               type='submit' className=' text-white hover:text-base font-bold bg-black 
                 cursor-pointer border-white px-8 lg:px-8 md:px-8 py-3 lg:py-3 md:py-6 mt-2 mb-2
                 text-sm lg:text-sm md:text-2xl' >
                Reset My Password
@@ -34,6 +36,8 @@ const ResetPassword = () => {
      </div>
     </form> 
   </div>  
+
+    </div>
 </>
   )
 }
