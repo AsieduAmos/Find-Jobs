@@ -72,7 +72,7 @@ const Foot = () => {
              </Link>
           </div>
              <div className=" text-center  ">
-             <Link to="/Addjob" className="inline-block text-white  text-base  
+             <Link to="/jobPage" className="inline-block text-white  text-base  
                   transition duration-300 ease-in-out">
                 Jobs
              </Link>
